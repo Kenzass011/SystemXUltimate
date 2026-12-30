@@ -15,3 +15,7 @@ py -m venv .venv
 # 4. Run the application
 .venv\Scripts\python main.py
 ```
+
+## UPTADE (Windows) 
+
+We added an installer to the app 
